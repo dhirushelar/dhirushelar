@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://dhirajshelar.vercel.app">
-  <img src="https://dhirajshelar.vercel.app/images/dhiraj-icon-circle.png" alt="Dhiraj Sanjay Shelar" width="96" height="96" />
-</a>
-
 # DHIRAJ SANJAY SHEALR
 
 **Computer Engineering (`2025–2029`) · Full-Stack & Applied AI Engineer · Founder, [SVASTIK Universe](https://dhirajshelar.vercel.app/ventures)**
